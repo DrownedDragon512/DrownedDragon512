@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 54" role="img" aria-label="Codeforces">
+  <style>
+    svg{color:#50545b}
+    @media(prefers-color-scheme:dark){svg{color:#b7bbc4}}
+    text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI",Arial,sans-serif}
+    @media(max-width:116px){
+      text{display:none}
+      g.mark{transform:translate(60px,6px) scale(1.83)}
+    }
+  </style>
+  <g class="mark" transform="translate(23 21) scale(.86)" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round">
+    <g fill="currentColor" stroke="none"><rect x="1" y="7" width="5.8" height="14" rx="1.4"/><rect x="9.1" y="2" width="5.8" height="19" rx="1.4"/><rect x="17.2" y="10" width="5.8" height="11" rx="1.4"/></g>
+  </g>
+  <text x="53" y="37" font-size="16" font-weight="500" fill="currentColor">Codeforces</text>
+</svg>

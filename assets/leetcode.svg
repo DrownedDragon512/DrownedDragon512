@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 54" role="img" aria-label="LeetCode">
+  <style>
+    svg{color:#50545b}
+    @media(prefers-color-scheme:dark){svg{color:#b7bbc4}}
+    text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI",Arial,sans-serif}
+    @media(max-width:116px){
+      text{display:none}
+      g.mark{transform:translate(60px,6px) scale(1.83)}
+    }
+  </style>
+  <g class="mark" transform="translate(30 21) scale(.86)" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M15.5 1.6 5 12.2c-1.6 1.6-1.6 3.7 0 5.3l3.6 3.6c1.6 1.6 3.8 1.6 5.4 0l3-3M8 9c3-3 5-3 7.4-.6l1.8 1.8M11 14.5h10"/>
+  </g>
+  <text x="60" y="37" font-size="16" font-weight="500" fill="currentColor">LeetCode</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 0 428 215" role="img" aria-label="Store dashboard, e-commerce analytics in Next.js">
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI",Arial,sans-serif}
+    svg{--bg:#f5f5f7;--title:#17181a;--sub:#60636b;--border:#e7e8eb;--panel:#fff;--rim:#dcdde1;--accent:#066edd;--dot:#cacdd2}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#171b21;--title:#f5f5f7;--sub:#a0a5af;--border:#282d34;--panel:#0d1015;--rim:#35393e;--accent:#78b4ff;--dot:#54575f}
+    }
+    .title{font-size:24px;font-weight:600;letter-spacing:-.8px;fill:var(--title)}
+    .sub{font-size:16px;letter-spacing:-.2px;fill:var(--sub)}
+    .mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill:var(--title)}
+    .mini{display:none}
+    @media(max-width:306px){
+      .full{display:none}
+      .mini{display:inline;font-size:36px}
+    }
+  </style>
+  <defs>
+    <clipPath id="bounds"><rect x=".5" y=".5" width="419" height="214" rx="20"/></clipPath>
+    <linearGradient id="tint" x2="0" y2="1">
+      <stop stop-color="var(--accent)" stop-opacity=".28"/>
+      <stop offset="1" stop-color="var(--accent)" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="420" height="215" fill="var(--bg)"/>
+    <text class="title full" x="26" y="44">Store dashboard</text>
+    <text class="sub full" x="26" y="70">Sales and inventory in Next.js</text>
+    <text class="title mini" x="26" y="58">Store dashboard</text>
+    <path d="M377 46l14-14m-14 0h14v14" fill="none" stroke="var(--sub)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <rect x="26" y="98" width="368" height="165" rx="14" fill="var(--panel)" stroke="var(--rim)"/>
+    <g stroke="var(--border)" stroke-dasharray="4 4">
+      <path d="M27 128H393M27 158H393M27 188H393"/>
+    </g>
+    <path fill="url(#tint)" d="M27 187 C52 187 64 157 92 165S122 191 152 171S184 137 214 150S249 164 276 143S318 108 347 128S374 139 393 135V217H27Z"/>
+    <path fill="none" stroke="var(--accent)" stroke-width="2.6" d="M27 187 C52 187 64 157 92 165S122 191 152 171S184 137 214 150S249 164 276 143S318 108 347 128S374 139 393 135"/>
+    <circle cx="276" cy="143" r="12" fill="var(--accent)" opacity=".15"/>
+    <circle cx="276" cy="143" r="5.5" stroke="var(--panel)" stroke-width="2.5" fill="var(--accent)"/>
+  </g>
+  <rect x=".5" y=".5" width="419" height="214" rx="20" fill="none" stroke="var(--border)"/>
+</svg>

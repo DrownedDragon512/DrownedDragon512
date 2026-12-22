@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 306" role="img" aria-labelledby="title">
+  <title id="title">Anant Joshi</title>
+  <style>
+    svg {
+      --sky: #f8f9fc; --haze: #dae5f6; --ink: #18191e;
+      --crest: #ffffff; --mist: #cddaf4; --silver: #f5f9ff;
+      --blue: #7098e9; --fold: #365590; --deep: #1d3065;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --sky: #090b12; --haze: #192e5b; --ink: #f5f7fc;
+        --crest: #e9f6ff; --mist: #1a3770; --silver: #7da7ed;
+        --blue: #3463d1; --fold: #102766; --deep: #04081a;
+      }
+    }
+    text {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Arial, sans-serif;
+      font-size: 100px; font-weight: 600; letter-spacing: -5px;
+      fill: var(--ink);
+    }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="1000" height="306" rx="26"/></clipPath>
+    <radialGradient id="sky" cx=".56" cy="1.22" r=".85">
+      <stop stop-color="var(--haze)"/>
+      <stop offset="1" stop-color="var(--sky)"/>
+    </radialGradient>
+    <linearGradient id="back" x2=".12" y2="1">
+      <stop stop-color="var(--crest)"/>
+      <stop offset=".32" stop-color="var(--mist)"/>
+      <stop offset="1" stop-color="var(--blue)"/>
+    </linearGradient>
+    <linearGradient id="satin" x1="0" y1=".35" x2=".99" y2=".52">
+      <stop stop-color="var(--blue)"/>
+      <stop offset=".16" stop-color="var(--silver)"/>
+      <stop offset=".29" stop-color="var(--crest)"/>
+      <stop offset=".52" stop-color="var(--blue)"/>
+      <stop offset=".75" stop-color="var(--deep)"/>
+      <stop offset=".93" stop-color="var(--blue)"/>
+      <stop offset="1" stop-color="var(--silver)"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".14" y1="0" x2=".39" y2="1">
+      <stop stop-color="var(--silver)"/>
+      <stop offset=".14" stop-color="var(--blue)"/>
+      <stop offset=".45" stop-color="var(--fold)"/>
+      <stop offset=".8" stop-color="var(--deep)"/>
+      <stop offset="1" stop-color="var(--blue)"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="var(--fold)"/>
+      <stop offset=".29" stop-color="var(--blue)"/>
+      <stop offset=".49" stop-color="var(--silver)"/>
+      <stop offset=".61" stop-color="var(--crest)"/>
+      <stop offset=".84" stop-color="var(--blue)"/>
+      <stop offset="1" stop-color="var(--deep)"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".72" cy=".45" r=".5">
+      <stop stop-color="var(--crest)" stop-opacity=".38"/>
+      <stop offset="1" stop-color="var(--blue)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="306" fill="url(#sky)"/>
+    <text x="498" y="151" text-anchor="middle">Anant Joshi</text>
+    <path fill="url(#back)" d="M-10 171 C328 425 625 74 1010 247 V320 H-10Z"/>
+    <path fill="url(#satin)" d="M-10 162 C266 145 467 477 1010 87 V320 H-10Z"/>
+    <path fill="url(#glass)" d="M-10 163 C267 155 483 514 1010 106 V320 H-10Z"/>
+    <path fill="url(#glow)" d="M-10 162 C266 145 467 477 1010 87 V320 H-10Z"/>
+    <path fill="url(#edge)" d="M-10 310 C465 362 676 62 1010 226 V320 H-10Z"/>
+    <path fill="url(#satin)" d="M-10 328 C482 364 705 78 1010 227 V340 H-10Z"/>
+    <path fill="url(#glow)" d="M-10 328 C482 364 705 78 1010 227 V340 H-10Z"/>
+  </g>
+</svg>
